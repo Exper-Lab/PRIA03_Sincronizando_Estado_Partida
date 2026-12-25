@@ -1,52 +1,56 @@
-# PRIA03 — control de rúbrica y pruebas (separado de la memoria)
+# PRIA03 — Contraste con enunciado y rúbrica
 
-Unidad 3 – Sincronizando el estado de la partida. RA2: verifica la ejecución de motores de videojuegos comprobando parámetros de programación en red. Evaluación del enunciado pp. 9–10; criterios RA2 a–g en p. 1. Estado de integración preliminar: base descargada, archivos fuente ampliados en copia aislada y compilación C# comprobada fuera de Unity; no listo para entregar. No se calcula nota porque faltan las evidencias del proyecto final.
+Versión corregida del 25/12/2026. Fuente: enunciado oficial CIDEAD PRIA03 pp. 1–10, contenidos §4.3 y orientaciones. Memoria original de Pages: 31 páginas, cuatro tablas y 28 figuras. Esta matriz registra evidencia observada; no asigna una nota ni afirma que el vídeo esté entregado.
 
-| Requisito | RA2/criterio | Evidencia actual o prevista | Estado |
+## Teoría: quince apartados contrastados
+
+| Componente | Descripción y función | Funcionamiento | Configuración y avanzado | Ventajas y limitaciones | Aplicación |
+|---|---|---|---|---|---|
+| NetworkVariable | §1.1: contenedor en NetworkBehaviour, NetworkObject | Value, dirty, spawn, OnValueChanged y despawn; diferencia con RPC | Tabla 1: tipos, initialValue, lectura/escritura, serialización, CheckDirtyState, NetworkVariableUpdateTraits | Acción, cooperativo y física; tráfico, actualización y autoridad | Vida y reloj persistentes durante la sesión, entrada tardía |
+| NetworkTransform | §1.2: posición, rotación y escala | Autoridad, deltas, recepción e interpolación | Tabla 2: ejes, umbrales, tick, espacio local, unreliable, cuaterniones, compresión, half-float, Slerp/Teleport | Suavidad frente a retraso, precisión/tráfico y predicción | Objetos cooperativos; no duplicar el controlador predictivo de la práctica |
+| NetworkRigidbody | §1.3: autoridad física | Rigidbody/NetworkTransform, copias cinemáticas, colisiones y triggers | Tabla 3: UseRigidbodyForMotion, AutoUpdateKinematicState, AutoSetKinematicOnDespawn, propiedades de Rigidbody, tick/FixedUpdate | Cooperativo/física/acción, retraso y coste, no determinismo distribuido | Bloque compartido y evento autoritativo; CharacterController de la práctica no es Rigidbody |
+
+Fuentes exclusivamente oficiales: temario y documentación/código instalado de NGO 2.9.2. Tabla 4 y §1.4 comparan estado lógico, espacial, físico, RPC y predicción. Se revisó que las opciones citadas existen en el paquete efectivo. No se afirma haber utilizado la skill solicitada, que no estaba disponible en las ubicaciones consultadas.
+
+## Baremo y evidencia
+
+| Bloque oficial (p. 9) | Máximo | Memoria / proyecto | Estado comprobado |
+|---|---:|---|---|
+| Teoría amplia, técnica y coherente | 2,5 | §1.1–1.4; tablas 1–4 | Quince aspectos revisados con fuentes oficiales |
+| Escena completa del apartado 4.3 | 2 | §2.1, figuras 1–10; escena identificada y prefab | Configuración y ejecución real en dos procesos |
+| Elementos y assets añadidos | 2 | §2.3, figuras 11–14; MatchTimer, NetworkObject, TMP, Button y adaptador | Referencias y posición verificadas; reloj sin solapamiento |
+| Código y justificación | 2 | §2.2–2.3; scripts y pruebas §2.4–2.6 | Autoridad, daño, deduplicación, cooldown, suscripciones, reloj y jugador local explicados |
+| Repositorio propio enlazado | 0,5 | §2.7 y README, URL de Exper-Lab | Publicación de la versión corregida; comprobación del árbol remoto al finalizar |
+| Vídeo de al menos 30 s, demostración y explicación | 1 | Requisitos §2.7 | Lo prepara el alumno; no se atribuye un vídeo final ya entregado |
+| Total de la tabla | 10 | | Sin estimar calificación |
+
+El texto de p. 10 menciona 1,5 puntos para vídeo, mientras p. 9 indica 1 y suma 10. Se conserva la discrepancia sin inventar un ajuste. Falta de profundidad/coherencia o explicación de código puede penalizar hasta un 50 %. El vídeo requiere perfil auténtico Moodle visible, escritorio/juego, sin rostro y explicación oral o escrita; se adjunta si ≤60 MB, o se enlaza si lo supera. El formato final de entrega indicado por el docente es PDF, pero no se genera en este encargo por instrucción expresa del alumno.
+
+## Casos reales y figuras de la memoria
+
+Las figuras remiten a `Capturas_Identificadas/manifest.json`. Figuras 1–14 están en pp. 8–17 y 19–22; §2.2 explica código en p. 18; figuras 15–28, en pp. 23–30.
+
+| ID | Acción | Observado | Figuras |
 |---|---|---|---|
-| NetworkVariable: descripción, funcionamiento, configuración/avanzado, ventajas/limitaciones en varios géneros y caso práctico | RA2 a,b,d,f · teoría | Borrador §1.1 + fuentes oficiales locales de NGO y temario | Redactado, pendiente revisión final |
-| NetworkTransform: los cinco aspectos | RA2 a,c,e,f · teoría | Borrador §1.2 y comparación §1.4 | Redactado, pendiente revisión final |
-| NetworkRigidbody: los cinco aspectos | RA2 a,b,c,f,g · teoría | Borrador §1.3 y comparación §1.4 | Redactado, pendiente revisión final |
-| Proyecto 3D del apartado 4.3: Suelo/SpawnA/SpawnB y tag Spawn, manager, Canvas, EventSystem, prefab Player_NET, mapas, motor/anticipación | RA2 a,b,c,e,f · escena | ZIP auténtico descargado y comprobado; Unity 6000.3.5f2, escena y prefab inventariados | Pendiente importación y ejecución |
-| Vida encima de cada jugador, estado inicial 100 | RA2 a,b,d,f · assets y código | PlayerStats integrado en copia y TMP enlazado en prefab; Inspector y dos instancias | Compilación aislada; prueba pendiente |
-| Empujón al atacar y descenso de vida | RA2 b,d · código | Attack y PlayerStats integrados en copia; casos P03–P07 | Compilación aislada; prueba pendiente |
-| Botón y/o acción de ataque, explicar configuración y funcionalidad | RA2 b,f · assets y código | AttackButton y herramienta de escena preparados + OnAttack; capturas de Canvas e Input Actions | Pendiente de ejecutar herramienta; prueba pendiente |
-| MatchTimer de escena y TMP en Canvas | RA2 a,d,e,f · assets | MatchTimer y herramienta de escena preparados; objeto y referencia TMP por crear | Compilación aislada; escena pendiente |
-| Segundos comunes, autoridad servidor y entrada tardía | RA2 b,d,g · código | MatchTimer; casos P08–P11 | Compilación aislada; prueba pendiente |
-| Paso a paso con capturas reales y justificación de código | RA2 b,f,g · memoria | Borrador §2; insertar evidencias de las fases | Parcial |
-| Repositorio Git propio enlazado | Requisito explícito p. 8 | URL y commit, verificar acceso | Pendiente |
-| Vídeo ≥30 s, demostración, perfil Moodle visible, sin rostro, explicación | Requisito p. 8 y rúbrica | Grabación auténtica P01–P12, sin inventar resultados | Pendiente |
-| Formato/nombre PDF | Requisito p. 8 | Cepero_Gonzalez_JoseCarlos_PRIA03_Tarea.pdf, revisión final | Pendiente |
+| P01 | Host y Client en dos procesos | Dos jugadores, vida 100; propietario local independiente | 8, 17 |
+| P02 | D/A y Espacio en ambas Game views | Host x −6→−3,50, y 1,08→2,32; cliente x 6→3,70, y 1,08→2,37 | 9–10 |
+| P03 | Ataque Host→Client | Ensayo instrumentado 100→90 y empujón; después botón del host 90→80 | 18, 20 |
+| P04 | Botón del cliente→Host | Host 100→90 y empujón; ambas vistas 90/90, muestra a 46 s | 19 |
+| P05 | Ataque a 5 m | Vida 80→80; sin daño | 22 |
+| P06 | Veinte RequestAttack en un frame | Un impacto: 80→70 bajo latencia; prueba del filtro local, no evasión maliciosa | 18, 23 |
+| P07 | Doce intentos a intervalos de 0,75 s | Vida llega a 0 y permanece en 0 con intentos adicionales | 24, 27 y registros |
+| P08 | Inicio Host y progreso | El reloj avanza desde el inicio de sesión; el cliente representa el estado replicado | 16–17 |
+| P09 | Conexión tardía | Ambas muestras en 8 s, captura posterior en 00:09 en ambos | 17 |
+| P10 | Desconectar/reconectar cliente | Nuevo propietario 2 con vida 100, Host conserva 90, reloj 118 s | 25–26 |
+| P11 | Simulador 150 ms ±30, pérdida 2 % | Disponible/conectado en ambos; estado de daño converge, no se exige simultaneidad instantánea | 21–24 |
+| P12 | Detener Play y nueva sesión | Vida 100 y contador nuevo; muestras finales 40 s en ambos; logs sin errores de ejecución buscados | 28 |
 
-## Baremo oficial (no estimación de nota)
+## Relación con RA2 a–g
 
-| Bloque | Máximo de la tabla de rúbrica | Cómo aspirar al máximo |
-|---|---:|---|
-| Teoría amplia y técnica basada en documentación oficial | 2,5 | Tres mecanismos y cinco aspectos de cada uno, diferencias y limitaciones justificadas. |
-| Escena de partida completa | 2 | Partir del apartado 4.3, mostrar escena, prefab, manager, input y predicción en funcionamiento. |
-| Elementos y assets añadidos | 2 | Mostrar vida, botón, MatchTimer y texto con referencias verificadas. |
-| Código y justificación | 2 | Explicar RPC, autoridad, daño, deduplicación, control de cooldown, valor inicial, suscripciones y reloj común. |
-| Repositorio | 0,5 | Enlace propio, versión final y acceso comprobado. |
-| Vídeo | 1 | ≥30 segundos, muestra funcionalidad y explicación. |
-| **Total** | **10** | |
+- a, f: NetworkObjects de jugador y reloj; NetworkManager, transporte y prefab, figuras 2, 4–6, 11.
+- b, d: Attack/PlayerStats/MatchTimer, RPC, NetworkVariables y permisos; §2.2–2.3 y pruebas.
+- c: teoría NetworkTransform y sincronización espacial del controlador predictivo del apartado 4.3; figuras 6 y 9–10. No se añade un componente competidor a la misma cápsula.
+- e: escena identificada, Build Settings, objetos de escena y puntos Spawn; figuras 1–3 y 11.
+- g: condiciones de conexión degradada y análisis de retardo, jitter/pérdida; figuras 21–24. Son dos procesos del mismo Mac, no dos dispositivos o redes físicas.
 
-El texto de la página 10 menciona hasta 1,5 puntos para el vídeo, mientras la tabla de la página 9 lo limita a 1 y suma 10. No hay que inventar un ajuste de puntuación: usar la tabla como referencia de planificación y confirmar con el docente si fuera necesario. La página 10 advierte penalizaciones de hasta 50 % por falta de explicación o duración inferior a 30 s; la página 9 advierte hasta 50 % por falta de justificación de código y falta de profundidad/coherencia teórica.
-
-## Casos de prueba pendientes
-
-Registrar fecha, versión Unity/NGO, conexión, condiciones, resultado observado, capturas y minuto de vídeo. Nunca marcar «superado» por disponer solo de código.
-
-| ID | Condición y acción | Resultado esperado | Observado / evidencia |
-|---|---|---|---|
-| P01 | Arrancar Host y después Client en dos instancias | Dos jugadores y spawn válido; cada uno controla solo su personaje | Pendiente |
-| P02 | Mover y saltar en ambas instancias; cambiar de dirección | Movimiento local anticipado, posición coherente y proxies interpolados | Pendiente |
-| P03 | En rango y orientación adecuada, host ataca al cliente (vida inicial 100) | Empujón visible y cliente 90 en ambas vistas; host 100 | Pendiente |
-| P04 | Cliente ataca al host | Empujón y descenso de 10 de la vida del host en ambas vistas | Pendiente |
-| P05 | Atacar fuera del alcance | No se modifica la vida de ningún personaje | Pendiente |
-| P06 | Disparar repetidamente más rápido que 0,5 s | No se aceptan impactos antes del cooldown; un impacto no aplica doble daño por colisionadores duplicados | Pendiente |
-| P07 | Repetir impactos válidos hasta alcanzar 0 y uno adicional | La vida no baja de 0 ni del máximo establecido al reiniciar | Pendiente |
-| P08 | Abrir host y observar contador durante 10 s | Reloj progresa desde 0 sin deriva acumulada; cliente refleja valor de red | Pendiente |
-| P09 | Conectar cliente después de 15 s o más de partida | El cliente muestra el valor actual del host, no 0; comprobar convergencia alrededor del tick | Pendiente |
-| P10 | Desconectar cliente y reconectar mientras host sigue conectado | Reloj continúa; estado actual del objeto del host se replica, sin afirmar persistencia del jugador recreado | Pendiente |
-| P11 | Simular latencia/jitter/pérdida (si el paquete está disponible) o probar LAN/Wi-Fi en dispositivos; repetir P03–P09 | No hay divergencia persistente de vida/tiempo; describir latencia visible y correcciones sin prometer igualdad instantánea | Pendiente |
-| P12 | Detener y empezar una nueva sesión de host; iniciar de nuevo cliente | Reloj reiniciado y jugador nuevo con vida inicial; sin suscripciones duplicadas ni errores | Pendiente |
+Sin páginas vacías en la auditoría de contenido de Pages; cada figura comparte página con su imagen y explicación. La identificación se verifica en las 28 capturas mediante OCR y revisión de la barra del editor. El archivo original de Pages permanece en iCloud y no se publica una memoria duplicada.

@@ -16,7 +16,7 @@ public static class PRIA03SceneSetup
         var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
         var canvasObject = GameObject.Find("Canvas");
         if (!scene.isLoaded || canvasObject == null || canvasObject.GetComponent<Canvas>() == null)
-            throw new System.InvalidOperationException("Abre SampleScene de la práctica original.");
+            throw new System.InvalidOperationException("Abre la escena de PRIA03.");
         if (GameObject.Find("MatchTimer") != null || canvasObject.transform.Find("AttackButton") != null)
             throw new System.InvalidOperationException("La escena ya tiene una ampliación. Revísala antes de repetir.");
         var sourceText = canvasObject.GetComponentInChildren<TMP_Text>(true);
@@ -77,5 +77,44 @@ public static class PRIA03SceneSetup
         EditorSceneManager.SaveScene(scene);
         Selection.activeGameObject = timer;
         Debug.Log("PRIA03: reloj y botón creados. Verifica NetworkObject, TMP y layout en la Game view.");
+    }
+    [MenuItem("PRIA03/Identificar escena del alumno")]
+    public static void IdentifyStudentScene()
+    {
+        if (EditorApplication.isPlayingOrWillChangePlaymode)
+            throw new System.InvalidOperationException("Detén Play antes de identificar la escena.");
+        var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+        const string expectedGuid = "99c9720ab356a0642a771bea13969a05";
+        string path = AssetDatabase.GUIDToAssetPath(expectedGuid);
+        if (!scene.isLoaded || scene.path != path)
+            throw new System.InvalidOperationException("Abre la escena de PRIA03 antes de renombrarla.");
+        if (scene.isDirty && !EditorSceneManager.SaveScene(scene))
+            throw new System.InvalidOperationException("No se pudo guardar la escena.");
+        string error = AssetDatabase.RenameAsset(path, "Cepero_Gonzalez_JoseCarlos");
+        if (!string.IsNullOrEmpty(error)) throw new System.InvalidOperationException(error);
+        var scenes = EditorBuildSettings.scenes;
+        for (int i = 0; i < scenes.Length; i++)
+            if (scenes[i].guid.ToString() == expectedGuid)
+                scenes[i].path = AssetDatabase.GUIDToAssetPath(expectedGuid);
+        EditorBuildSettings.scenes = scenes;
+        EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene());
+        Debug.Log("PRIA03: escena identificada como Cepero_Gonzalez_JoseCarlos; GUID conservado.");
+    }
+    [MenuItem("PRIA03/Preparar nueva secuencia documentada")]
+    public static void PrepareDocumentedSequence()
+    {
+        if (EditorApplication.isPlayingOrWillChangePlaymode)
+            throw new System.InvalidOperationException("Detén Play antes de preparar la secuencia.");
+        var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+        if (scene.name != "Cepero_Gonzalez_JoseCarlos")
+            throw new System.InvalidOperationException("Abre la escena identificada del alumno.");
+        foreach (var name in new[] { "MatchTimer", "AttackButton", "MatchTimerText" })
+        {
+            GameObject target = name == "MatchTimer" ? GameObject.Find(name) : GameObject.Find("Canvas/" + name);
+            if (target != null) Undo.DestroyObjectImmediate(target);
+        }
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+        Debug.Log("PRIA03: nueva secuencia documentada preparada; se han retirado solo reloj y botón de ataque. Los scripts de vida y ataque se conservan para revisar su configuración real.");
     }
 }

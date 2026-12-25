@@ -1,26 +1,27 @@
-# Casos límite y red adversa — 25/12/2026
+# Casos límite, latencia y entrega — versión corregida
 
 ## Método
 
-Dos procesos reales Unity 6000.3.8f1, NGO 2.9.2, MPPM. Banco de pruebas explícito solo de editor; no sustituye las pruebas manuales anteriores. Usa PlayerStats/Attack reales, RPC y NetworkVariables. Coloca al Host mediante Teleport a distancias conocidas; no fabrica entradas ni resultados. No altera los parámetros de daño, alcance o cooldown.
+Dos procesos Unity 6000.3.8f1/NGO 2.9.2 mediante MPPM. Entrada manual para movimiento/salto y botones. Banco de pruebas explícito solo de editor para distancias conocidas, ráfagas y límite de vida: usa los objetos reales y RequestAttack/RPC/NetworkVariables; no cambia reglas de vida ni fabrica resultados. El posicionamiento instrumental se declara en Pages. No es una prueba de evasión del control local ni de dos dispositivos físicos.
 
-## Resultados observados
+## Resultados de la secuencia identificada
 
-- Network Simulator: retardo 150 ms, jitter ±30 ms, pérdida 2%, disponible y conectado en ambos procesos. No es una medición de RTT ni prueba de Internet real.
-- Fuera de alcance: 5 m, vida 100→100.
-- 20 solicitudes en un frame: 100→90, un impacto aceptado. Verifica bloqueo local y daño único con colliders; la validación del cooldown servidor está además en el código. No se afirma un ensayo de evasión del control local.
-- 12 solicitudes posteriores espaciadas 0,75 s: desde 90 hasta 0; tres impactos extra conservan 0.
-- Ambas instancias coinciden en vida 0 y reloj 130 s tras propagación.
-- Nueva sesión de red adversa: vida cliente 90 y reloj 47 s en ambos procesos; posteriores muestras 133 s y posiciones convergentes. La diferencia inicial de un segundo es compatible con retraso de entrega; no se exige igualdad instantánea alrededor del cambio de entero.
-- El empujón continuado expulsó a los personajes del suelo y siguieron cayendo. La base no implementa respawn al caer. Se documenta y se reinicia la sesión; no se reconstruye una captura con jugadores que ya no están en cámara.
-- Los intentos 23/24 no acreditan salto bajo latencia: el cliente estaba desconectado en esas repeticiones. No se utilizan como prueba superada. El movimiento/salto manual validado pertenece a las figuras anteriores.
+- Simulador real de Multiplayer Tools: 150 ms de retardo configurado, jitter ±30 ms y pérdida 2 %, disponible/conectado en ambos procesos; no se presenta como RTT medido de Internet.
+- Fuera de alcance, 5 m: vida 80→80.
+- Veinte RequestAttack en un frame: vida 80→70. Prueba del cooldown local y daño único; la validación del cooldown servidor se revisa además en código, sin atribuir un ensayo de evasión.
+- Doce intentos a intervalos de 0,75 s: vida llega a 0 y los posteriores conservan 0.
+- El empujón continuado expulsa a los personajes del suelo; no existe respawn automático en la base. Se documenta y se reinicia la sesión.
+- Reconexión: nuevo propietario 2 y vida 100 para el cliente; el Host conserva 90 y ambos muestran 118 s en las muestras.
+- Nueva sesión: vida 100 en ambos; reloj nuevo y muestras finales coincidentes a 40 s.
 
-## Teoría
+Figuras 21–28 y registros de `Capturas_Identificadas/`. Los resultados antiguos 100→100, 100→90 y 130 s pertenecen a los logs previos de `Pruebas/`; no se mezclan con esta nueva secuencia. Las antiguas tomas 23/24 no acreditaron salto bajo latencia y no están en las 28 figuras actuales.
 
-Revisados cinco aspectos de NetworkVariable, NetworkTransform y NetworkRigidbody contra enunciado, orientaciones completas, temario y paquete oficial local NGO 2.9.2. Añadido NetworkVariableUpdateTraits. Comprobados AutoUpdateKinematicState y AutoSetKinematicOnDespawn y sincronización física en el código instalado. Pages conserva las tablas y añade auditoría y resultados, sin exportar PDF.
+## Teoría y rúbrica
+
+Quince aspectos (cinco por cada componente) contrastados con enunciado, orientaciones, temario y paquete oficial local NGO 2.9.2. Opciones avanzadas verificadas en tablas nativas de Pages: NetworkVariableUpdateTraits, ejes/umbrales/interpolación/cuaterniones y AutoUpdateKinematicState/AutoSetKinematicOnDespawn, entre otras. La matriz 01 relaciona los seis bloques de puntuación y RA2 a–g con secciones y figuras.
 
 ## Entrega externa
 
-Identidad Git recuperada: Exper-Lab. Repositorio local inicializado y commit creado. Sin remoto publicado ni URL verificada: comprobación de credencial del Llavero rechazada por revisión automática; autorización específica solicitada. No se ha intentado eludir ese rechazo.
+Repositorio propio: https://github.com/Exper-Lab/PRIA03_Sincronizando_Estado_Partida . Publicación autorizada y efectuada mediante la sesión autenticada del navegador integrado; la CLI no disponía de credencial utilizable. Se contrasta el árbol remoto con el local después de publicar. No se copia ni modifica PRIA02 ni el original del profesor.
 
-Toma técnica auténtica: Video/PRIA03_toma_tecnica_sin_perfil_Moodle.mov, duración ISO-BMFF verificada 40,0 s; 14.210.173 bytes (<60 MB). No contiene perfil Moodle y no se presenta como vídeo final completo. No audio ni música añadidos. Debe grabarse la toma final con el perfil auténtico visible. Se ha solicitado al usuario abrirlo en iab porque el helper de control sigue fallando. No se utiliza navegador externo.
+El vídeo final lo grabará José Carlos: ≥30 s, escritorio/juego y perfil Moodle auténtico visible, sin rostro, con explicación oral o escrita. Adjuntar si ≤60 MB; enlace accesible si supera el tamaño. La toma técnica existente sin perfil Moodle no se considera final. No se añade música. No se genera PDF ni se duplica la memoria original de Pages.
