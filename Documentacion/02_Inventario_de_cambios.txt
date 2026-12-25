@@ -1,0 +1,15 @@
+NUEVO: Assets/Editor/PRIA03SceneSetup.cs
+NUEVO: Assets/Editor/PRIA03SceneSetup.cs.meta
+NUEVO: Assets/Editor.meta
+MODIFICADO: Assets/Prefab/Player_NET.prefab
+NUEVO: Assets/Scripts/AttackButton.cs
+NUEVO: Assets/Scripts/AttackButton.cs.meta
+MODIFICADO: Assets/Scripts/Character/Attack.cs
+MODIFICADO: Assets/Scripts/Character/CharacterMotorCC.cs
+MODIFICADO: Assets/Scripts/Character/NetPredictedController.cs
+MODIFICADO: Assets/Scripts/Character/PlayerStats.cs
+NUEVO: Assets/Scripts/MatchTimer.cs
+NUEVO: Assets/Scripts/MatchTimer.cs.meta
+MODIFICADO: Assets/Scripts/SimpleNetUI.cs
+NUEVO: Documentacion/00_Estado_y_fases.md
+NUEVO: Documentacion/01_Matriz_Rubrica_y_Pruebas.md
