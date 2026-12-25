@@ -1,0 +1,64 @@
+2026-12-25T14:48:55.9474000Z | host | segundos=2 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:49:13.3146590Z | host | segundos=19 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:49:52.6642830Z | host | segundos=58 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:50:35.7314000Z | host | segundos=0 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:50:52.5735740Z | host | segundos=10 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:51:19.8530850Z | host | segundos=37 | owner=0 vida=100 pos=(1.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Fuera de alcance (5 m): vida 100 → 100
+2026-12-25T14:51:30.9496800Z | host | segundos=48 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.00, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T14:51:38.5072820Z | host | segundos=56 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.79, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T14:51:59.5630470Z | host | segundos=77 | owner=0 vida=100 pos=(5.69, 1.08, 0.00); owner=1 vida=80 pos=(6.79, 1.08, 0.00) | Impacto secuencial; vida objetivo=80; restantes=11
+2026-12-25T14:52:00.3155230Z | host | segundos=77 | owner=0 vida=100 pos=(6.49, 1.08, 0.00); owner=1 vida=70 pos=(7.59, 1.08, 0.00) | Impacto secuencial; vida objetivo=70; restantes=10
+2026-12-25T14:52:01.0677440Z | host | segundos=78 | owner=0 vida=100 pos=(7.28, 1.08, 0.00); owner=1 vida=60 pos=(8.38, 1.08, 0.00) | Impacto secuencial; vida objetivo=60; restantes=9
+2026-12-25T14:52:01.8242050Z | host | segundos=79 | owner=0 vida=100 pos=(8.08, 1.08, 0.00); owner=1 vida=50 pos=(9.18, 1.08, 0.00) | Impacto secuencial; vida objetivo=50; restantes=8
+2026-12-25T14:52:02.5765310Z | host | segundos=80 | owner=0 vida=100 pos=(8.87, 1.08, 0.00); owner=1 vida=40 pos=(9.97, 1.08, 0.00) | Impacto secuencial; vida objetivo=40; restantes=7
+2026-12-25T14:52:03.3283220Z | host | segundos=80 | owner=0 vida=100 pos=(9.67, -6.97, 0.00); owner=1 vida=30 pos=(10.77, -6.97, 0.00) | Impacto secuencial; vida objetivo=30; restantes=6
+2026-12-25T14:52:04.0810470Z | host | segundos=81 | owner=0 vida=100 pos=(10.46, -28.80, 0.00); owner=1 vida=20 pos=(11.56, -28.80, 0.00) | Impacto secuencial; vida objetivo=20; restantes=5
+2026-12-25T14:52:04.8336900Z | host | segundos=82 | owner=0 vida=100 pos=(11.25, -55.05, 0.00); owner=1 vida=10 pos=(12.35, -55.05, 0.00) | Impacto secuencial; vida objetivo=10; restantes=4
+2026-12-25T14:52:05.5911140Z | host | segundos=83 | owner=0 vida=100 pos=(12.05, -81.88, 0.00); owner=1 vida=0 pos=(13.15, -81.88, 0.00) | Impacto secuencial; vida objetivo=0; restantes=3
+2026-12-25T14:52:06.3432030Z | host | segundos=83 | owner=0 vida=100 pos=(12.84, -108.13, 0.00); owner=1 vida=0 pos=(13.94, -108.13, 0.00) | Impacto secuencial; vida objetivo=0; restantes=2
+2026-12-25T14:52:07.0995090Z | host | segundos=84 | owner=0 vida=100 pos=(13.64, -134.38, 0.00); owner=1 vida=0 pos=(14.74, -134.38, 0.00) | Impacto secuencial; vida objetivo=0; restantes=1
+2026-12-25T14:52:07.8511670Z | host | segundos=85 | owner=0 vida=100 pos=(14.43, -161.21, 0.00); owner=1 vida=0 pos=(15.53, -161.21, 0.00) | Impacto secuencial; vida objetivo=0; restantes=0
+2026-12-25T14:52:53.3160210Z | host | segundos=130 | owner=0 vida=100 pos=(14.43, -1751.96, 0.00); owner=1 vida=0 pos=(16.33, -1751.96, 0.00) | Impacto secuencial; vida objetivo=0; restantes=0
+2026-12-25T14:53:28.1106620Z | host | segundos=0 |  | Sin ensayo instrumentado
+2026-12-25T14:53:45.8152490Z | host | segundos=8 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:54:22.0999940Z | host | segundos=45 | owner=0 vida=100 pos=(-2.30, 1.08, -3.60) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:54:38.4496800Z | host | segundos=61 | owner=0 vida=100 pos=(-2.30, 1.08, -3.60) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:55:34.4474620Z | host | segundos=117 | owner=0 vida=100 pos=(-2.30, 1.08, -3.60) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:57:07.1793580Z | host | listening=True connected=True | segundos=0 | owner=0 vida=100 pos=(-6.00, 0.50, 0.00) | Sin ensayo instrumentado
+2026-12-25T14:57:20.2958080Z | host | listening=True connected=True | segundos=13 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:57:49.7858410Z | host | listening=True connected=True | segundos=43 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.00, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T14:57:54.5793270Z | host | listening=True connected=True | segundos=47 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.79, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T14:59:20.0792680Z | host | listening=True connected=True | segundos=133 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.79, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T15:28:44.5500000Z | host | listening=False connected=False | segundos=-1 |  | Sin ensayo instrumentado
+2026-12-25T15:29:37.6131150Z | host | listening=False connected=False | segundos=-1 |  | Sin ensayo instrumentado
+2026-12-25T15:29:37.8959090Z | host | listening=True connected=True | segundos=-1 | owner=0 vida=100 pos=(-6.00, 0.50, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:30:01.5200200Z | host | listening=True connected=True | segundos=-1 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:30:02.6831970Z | host | listening=True connected=True | segundos=-1 | owner=0 vida=100 pos=(-3.50, 2.32, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:30:56.5740240Z | host | listening=False connected=False | segundos=0 |  | Sin ensayo instrumentado
+2026-12-25T15:30:57.6535630Z | host | listening=True connected=True | segundos=0 | owner=0 vida=100 pos=(-6.00, 0.50, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:31:05.8108830Z | host | listening=True connected=True | segundos=8 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:31:26.8622030Z | host | listening=True connected=True | segundos=29 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.00, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T15:31:43.6447050Z | host | listening=True connected=True | segundos=46 | owner=0 vida=90 pos=(4.11, 1.08, 0.00); owner=1 vida=90 pos=(5.99, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T15:31:58.6668300Z | host | listening=True connected=True | segundos=61 | owner=0 vida=90 pos=(4.91, 1.08, 0.00); owner=1 vida=80 pos=(6.79, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 100 → 90. Un impacto no duplica daño por colliders.
+2026-12-25T15:32:11.9318420Z | host | listening=True connected=True | segundos=74 | owner=0 vida=90 pos=(4.91, 1.08, 0.00); owner=1 vida=80 pos=(6.79, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T15:32:14.1735910Z | host | listening=True connected=True | segundos=76 | owner=0 vida=90 pos=(1.79, 1.08, 0.00); owner=1 vida=80 pos=(6.79, 1.08, 0.00) | Fuera de alcance (5 m): vida 80 → 80
+2026-12-25T15:32:17.4368150Z | host | listening=True connected=True | segundos=79 | owner=0 vida=90 pos=(5.69, 1.08, 0.00); owner=1 vida=70 pos=(6.79, 1.08, 0.00) | Cooldown: 20 solicitudes/frame; vida 80 → 70. Un impacto no duplica daño por colliders.
+2026-12-25T15:32:37.4571150Z | host | listening=True connected=True | segundos=99 | owner=0 vida=90 pos=(6.48, 1.08, 0.00); owner=1 vida=60 pos=(7.58, 1.08, 0.00) | Impacto secuencial; vida objetivo=60; restantes=11
+2026-12-25T15:32:38.2097760Z | host | listening=True connected=True | segundos=100 | owner=0 vida=90 pos=(7.28, 1.08, 0.00); owner=1 vida=50 pos=(8.38, 1.08, 0.00) | Impacto secuencial; vida objetivo=50; restantes=10
+2026-12-25T15:32:38.9632230Z | host | listening=True connected=True | segundos=101 | owner=0 vida=90 pos=(8.07, 1.08, 0.00); owner=1 vida=40 pos=(9.17, 1.08, 0.00) | Impacto secuencial; vida objetivo=40; restantes=9
+2026-12-25T15:32:39.7143300Z | host | listening=True connected=True | segundos=102 | owner=0 vida=90 pos=(8.87, 1.08, 0.00); owner=1 vida=30 pos=(9.97, 1.08, 0.00) | Impacto secuencial; vida objetivo=30; restantes=8
+2026-12-25T15:32:40.4677660Z | host | listening=True connected=True | segundos=102 | owner=0 vida=90 pos=(9.66, -6.97, 0.00); owner=1 vida=20 pos=(10.76, -6.97, 0.00) | Impacto secuencial; vida objetivo=20; restantes=7
+2026-12-25T15:32:41.2185590Z | host | listening=True connected=True | segundos=103 | owner=0 vida=90 pos=(10.45, -28.79, 0.00); owner=1 vida=10 pos=(11.55, -28.79, 0.00) | Impacto secuencial; vida objetivo=10; restantes=6
+2026-12-25T15:32:41.9698450Z | host | listening=True connected=True | segundos=104 | owner=0 vida=90 pos=(11.25, -55.04, 0.00); owner=1 vida=0 pos=(12.35, -55.04, 0.00) | Impacto secuencial; vida objetivo=0; restantes=5
+2026-12-25T15:32:42.7229460Z | host | listening=True connected=True | segundos=105 | owner=0 vida=90 pos=(12.04, -81.29, 0.00); owner=1 vida=0 pos=(13.14, -81.29, 0.00) | Impacto secuencial; vida objetivo=0; restantes=4
+2026-12-25T15:32:43.4738330Z | host | listening=True connected=True | segundos=105 | owner=0 vida=90 pos=(12.84, -108.13, 0.00); owner=1 vida=0 pos=(13.94, -108.13, 0.00) | Impacto secuencial; vida objetivo=0; restantes=3
+2026-12-25T15:32:44.2276350Z | host | listening=True connected=True | segundos=106 | owner=0 vida=90 pos=(13.63, -134.38, 0.00); owner=1 vida=0 pos=(14.73, -134.38, 0.00) | Impacto secuencial; vida objetivo=0; restantes=2
+2026-12-25T15:32:44.9795280Z | host | listening=True connected=True | segundos=107 | owner=0 vida=90 pos=(14.43, -160.63, 0.00); owner=1 vida=0 pos=(15.53, -160.63, 0.00) | Impacto secuencial; vida objetivo=0; restantes=1
+2026-12-25T15:32:45.7314570Z | host | listening=True connected=True | segundos=108 | owner=0 vida=90 pos=(15.22, -186.88, 0.00); owner=1 vida=0 pos=(16.32, -186.88, 0.00) | Impacto secuencial; vida objetivo=0; restantes=0
+2026-12-25T15:32:51.7394140Z | host | listening=True connected=True | segundos=114 | owner=0 vida=90 pos=(15.22, -396.88, 0.00) | Impacto secuencial; vida objetivo=0; restantes=0
+2026-12-25T15:32:55.9906260Z | host | listening=True connected=True | segundos=118 | owner=0 vida=90 pos=(15.22, -546.21, 0.00); owner=2 vida=100 pos=(-6.00, 1.08, 0.00) | Impacto secuencial; vida objetivo=0; restantes=0
+2026-12-25T15:33:24.6576260Z | host | listening=True connected=True | segundos=147 | owner=0 vida=90 pos=(15.22, -1549.54, 0.00); owner=2 vida=100 pos=(-6.00, 1.08, 0.00) | Impacto secuencial; vida objetivo=0; restantes=0
+2026-12-25T15:33:30.2055320Z | host | listening=False connected=False | segundos=0 |  | Sin ensayo instrumentado
+2026-12-25T15:33:30.7656800Z | host | listening=True connected=True | segundos=0 | owner=0 vida=100 pos=(-6.00, 0.50, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:33:34.6914370Z | host | listening=True connected=True | segundos=4 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Sin ensayo instrumentado
+2026-12-25T15:34:11.3099900Z | host | listening=True connected=True | segundos=40 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Sin ensayo instrumentado

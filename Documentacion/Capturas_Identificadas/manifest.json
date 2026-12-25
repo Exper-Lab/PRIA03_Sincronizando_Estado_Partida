@@ -1,0 +1,170 @@
+[
+  {
+    "figura": 1,
+    "archivo": "01_escena_base_identificada.png",
+    "capturada": "2026-12-25T16:24:40.972762+01:00",
+    "sha256": "c6d9dbf74ccd0bf94dccfed46b8694022ab8bc40cacf5f8918e6dbd9236fbe4c"
+  },
+  {
+    "figura": 2,
+    "archivo": "02_networkmanager.png",
+    "capturada": "2026-12-25T16:27:34.249676+01:00",
+    "sha256": "bced6ce063951a000da5fac5a7eea3978fa9dc6649cf26dcd65052ff95a730ca"
+  },
+  {
+    "figura": 3,
+    "archivo": "03_suelo_spawn.png",
+    "capturada": "2026-12-25T16:27:46.740691+01:00",
+    "sha256": "bced6ce063951a000da5fac5a7eea3978fa9dc6649cf26dcd65052ff95a730ca"
+  },
+  {
+    "figura": 4,
+    "archivo": "04_prefab_jugador.png",
+    "capturada": "2026-12-25T16:27:48.927844+01:00",
+    "sha256": "80d2bc521d3fcbf063621524a7a9b597413849d7a0ec97ea4cf331c9dcdc4ad0"
+  },
+  {
+    "figura": 5,
+    "archivo": "05_prefab_vida_motor.png",
+    "capturada": "2026-12-25T16:28:26.438796+01:00",
+    "sha256": "ba48479439becc289624f4bfc0c14d3f5d61d8fedb41ba99b2163bad585ff013"
+  },
+  {
+    "figura": 6,
+    "archivo": "06_ataque_configuracion.png",
+    "capturada": "2026-12-25T16:28:27.513861+01:00",
+    "sha256": "4e57790669505930d2065e2fc80ff4067eb59b77712c3f16a129273ac2b474c8"
+  },
+  {
+    "figura": 7,
+    "archivo": "07_input_actions.png",
+    "capturada": "2026-12-25T16:28:41.036053+01:00",
+    "sha256": "308cec97b5257cf05dc482313b04d7109f0cbcc34b1eb260fed18686b2b4e461"
+  },
+  {
+    "figura": 8,
+    "archivo": "08_base_dos_instancias.png",
+    "capturada": "2026-12-25T16:29:43.044007+01:00",
+    "sha256": "3d7564de88dddb5d59e512b8ac7e1ef03c37c513210622590b37cfd9a7ce864e"
+  },
+  {
+    "figura": 9,
+    "archivo": "09_host_movimiento_salto.png",
+    "capturada": "2026-12-25T16:30:02.896994+01:00",
+    "sha256": "16968f83bdcce2690d76b6cba3a461a69ddf87def48e3ea29bcf171bd1f9d2c3"
+  },
+  {
+    "figura": 10,
+    "archivo": "10_client_movimiento_salto.png",
+    "capturada": "2026-12-25T16:30:04.300958+01:00",
+    "sha256": "838069377156e5dfd5bc88872ea09eb21a4f845dc09bbd34d42c652c824d77c6"
+  },
+  {
+    "figura": 11,
+    "archivo": "11_creacion_reloj_networkobject.png",
+    "capturada": "2026-12-25T16:30:22.992753+01:00",
+    "sha256": "bd124d7235beed24a2da6da4c8a485c6eb5dedf2455696f77fe7cb16aa0117b4"
+  },
+  {
+    "figura": 12,
+    "archivo": "12_reloj_recttransform.png",
+    "capturada": "2026-12-25T16:30:34.078675+01:00",
+    "sha256": "fd64e577ab5978e1bb6ee2df35b5353e0ce9a6f510d403a948889b56fbff948d"
+  },
+  {
+    "figura": 13,
+    "archivo": "13_boton_recttransform.png",
+    "capturada": "2026-12-25T16:30:35.256846+01:00",
+    "sha256": "20d248c622f425ffce27d54176c029e9da6289414a267b75f10b88d85d213433"
+  },
+  {
+    "figura": 14,
+    "archivo": "14_boton_adaptador.png",
+    "capturada": "2026-12-25T16:30:53.274126+01:00",
+    "sha256": "165d448217534e0d43cd8cf61765bfaa5db6ed0991a55d6ea5e0a3405c8ff2c3"
+  },
+  {
+    "figura": 15,
+    "archivo": "15_interfaz_sin_sesion.png",
+    "capturada": "2026-12-25T16:30:57.544260+01:00",
+    "sha256": "8c954e24574b56c50d9cb29e1cc08cf99a59ec5030842e8330990d505d45edc3"
+  },
+  {
+    "figura": 16,
+    "archivo": "16_host_reloj.png",
+    "capturada": "2026-12-25T16:31:02.786444+01:00",
+    "sha256": "7a31bc859ecaa67adf687f0c41f37c4b68808992af42be67ecf8203140d45625"
+  },
+  {
+    "figura": 17,
+    "archivo": "17_client_tardio.png",
+    "capturada": "2026-12-25T16:31:07.042848+01:00",
+    "sha256": "5c5b458fd63e6dce5458f80d2d5ad52030e50e873c5ffc138d49ee72d534f138"
+  },
+  {
+    "figura": 18,
+    "archivo": "18_host_empujon_dano.png",
+    "capturada": "2026-12-25T16:31:29.117558+01:00",
+    "sha256": "cbd1e169a5aa63c067e66bc04f1f518f98dd68eca890e224c356e1f2aa810c87"
+  },
+  {
+    "figura": 19,
+    "archivo": "19_client_boton_ataque.png",
+    "capturada": "2026-12-25T16:31:44.897631+01:00",
+    "sha256": "86684cefbc8cd525cf71435e634188e83bbd1bf0246ae0ab5d56fad379d8d556"
+  },
+  {
+    "figura": 20,
+    "archivo": "20_host_boton_ataque.png",
+    "capturada": "2026-12-25T16:31:59.918051+01:00",
+    "sha256": "6e2ac1385e2fa025f43d144a8af9fd80f8c4bdcfa53194c81389aa6ca7c31634"
+  },
+  {
+    "figura": 21,
+    "archivo": "21_latencia_configuracion.png",
+    "capturada": "2026-12-25T16:32:14.161250+01:00",
+    "sha256": "d951195de77dda63bb47266f7bc424965d15d9f51d9e71ff5c8c645759cfb644"
+  },
+  {
+    "figura": 22,
+    "archivo": "22_fuera_alcance.png",
+    "capturada": "2026-12-25T16:32:17.425647+01:00",
+    "sha256": "226f20457c5413e8ab5824b849eff169f8576b43b6918d4511faa5646a5b5f43"
+  },
+  {
+    "figura": 23,
+    "archivo": "23_dano_con_latencia.png",
+    "capturada": "2026-12-25T16:32:20.680205+01:00",
+    "sha256": "d4d80f133808d471c694d00531a3912fe1b28e05be19249bb0aba0d7916d2e50"
+  },
+  {
+    "figura": 24,
+    "archivo": "24_vida_minima.png",
+    "capturada": "2026-12-25T16:32:49.718377+01:00",
+    "sha256": "70566a01b5cb870a9555b73e8eb3dfe80fec2e252fd2cf21047b9e8c94ac8ea5"
+  },
+  {
+    "figura": 25,
+    "archivo": "25_desconexion.png",
+    "capturada": "2026-12-25T16:32:52.971126+01:00",
+    "sha256": "6797c3c837bd683ecf4669544f9624651d9ecc37b4ff60c1688e34409cbb0dcf"
+  },
+  {
+    "figura": 26,
+    "archivo": "26_reconexion.png",
+    "capturada": "2026-12-25T16:32:57.218103+01:00",
+    "sha256": "56dec327fc83c4e054067014ae29b822558f5a9532962e081db3987abcafc075"
+  },
+  {
+    "figura": 27,
+    "archivo": "27_resultado_limite.png",
+    "capturada": "2026-12-25T16:33:24.647590+01:00",
+    "sha256": "bd26214005756d79b27ee45377e6f7353ca5447e01e47f9ecb57d18177eea54e"
+  },
+  {
+    "figura": 28,
+    "archivo": "29_reinicio_consolas.png",
+    "capturada": "2026-12-25T16:34:12.527972+01:00",
+    "sha256": "69d22f4324ce56e1dc5553fc1fa2159fbe2b5befea9c4a51193a995947235c60"
+  }
+]

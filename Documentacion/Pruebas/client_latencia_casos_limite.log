@@ -1,0 +1,17 @@
+2026-12-25T14:48:55.9467590Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:49:13.3141360Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:49:52.6642780Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:50:35.9306590Z | client | segundos=0 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:50:52.5733590Z | client | segundos=9 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:51:38.5082570Z | client | segundos=55 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.75, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:52:53.3157980Z | client | segundos=130 | owner=0 vida=100 pos=(14.43, -1737.58, 0.00); owner=1 vida=0 pos=(16.20, -1759.55, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:53:28.1635560Z | client | segundos=0 |  | Sin ensayo instrumentado
+2026-12-25T14:53:45.8146150Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:54:22.0996630Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:54:38.4482110Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:55:34.4474210Z | client | segundos=1 |  | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=False; conectado=False
+2026-12-25T14:57:11.7197700Z | client | listening=False connected=False | segundos=0 |  | Sin ensayo instrumentado
+2026-12-25T14:57:12.5612110Z | client | listening=True connected=False | segundos=0 |  | Sin ensayo instrumentado
+2026-12-25T14:57:20.2950000Z | client | listening=True connected=True | segundos=13 | owner=0 vida=100 pos=(-6.00, 1.08, 0.00); owner=1 vida=100 pos=(6.00, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:57:54.5793050Z | client | listening=True connected=True | segundos=47 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.75, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
+2026-12-25T14:59:20.0780840Z | client | listening=True connected=True | segundos=133 | owner=0 vida=100 pos=(4.90, 1.08, 0.00); owner=1 vida=90 pos=(6.79, 1.08, 0.00) | Simulador: 150 ms ±30 ms; pérdida 2%; disponible=True; conectado=True
