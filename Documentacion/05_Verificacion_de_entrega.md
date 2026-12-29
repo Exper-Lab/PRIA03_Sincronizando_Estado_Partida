@@ -2,7 +2,7 @@
 
 ## Documentos y proyecto contrastados
 
-Memoria original `Cepero_Gonzalez_JoseCarlos_PRIA03_Tarea.pages`, en iCloud > Pages > Formación: 36 páginas, cuatro tablas nativas y 28 figuras reales en el flujo del texto, más una ilustración conceptual de portada. La revisión del 29/12/2026 adapta la maquetación al modelo DGPyP01: Publico Headline en portada y títulos, Charter 10,5 en cuerpo y Avenir Next 8 en navegación/pies. El índice nativo enlaza 19 destinos y tiene numeración alineada. No hay páginas vacías; las imágenes de cada figura y sus explicaciones comparten página. No se crea una memoria duplicada ni se exporta PDF.
+Memoria original `Cepero_Gonzalez_JoseCarlos_PRIA03_Tarea.pages`, en iCloud > Pages > Formación: 36 páginas, cuatro tablas nativas y 28 figuras reales en el flujo del texto, más una ilustración conceptual de portada. La revisión del 29/12/2026 adapta la maquetación al modelo DGPyP02. La portada y los títulos utilizan Publico Headline, el cuerpo utiliza Charter de 10,5 puntos y los pies de figura utilizan Avenir Next en cursiva de 8 puntos. Cada figura incluye la hora local de la captura. La guía conserva el índice automático de Pages. El índice nativo enlaza 19 destinos y tiene numeración alineada. No hay páginas vacías; las imágenes de cada figura y sus explicaciones comparten página.
 
 Proyecto Unity 6000.3.8f1 LTS. Escena activa y Build Settings: `Assets/Scenes/Cepero_Gonzalez_JoseCarlos.unity`, GUID conservado. Existe exactamente un MatchTimer, un MatchTimerText y un AttackButton. No se mantiene SampleScene como escena de entrega. Packages fija las versiones usadas en las pruebas.
 
