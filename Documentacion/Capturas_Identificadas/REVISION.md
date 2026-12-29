@@ -1,12 +1,12 @@
-# Revisión de evidencias identificadas — 25/12/2026
+# Revisión de evidencias identificadas — pruebas 25/12/2026, memoria final 29/12/2026
 
 Memoria original revisada en Apple Pages, sin crear otra memoria ni generar PDF:
 `iCloud/Pages/Formación/Cepero_Gonzalez_JoseCarlos_PRIA03_Tarea.pages`.
 
-- 31 páginas, 28 imágenes nuevas en el flujo del texto, cuatro tablas nativas de teoría conservadas y cero cuadros de texto flotantes.
-- Cada figura comparte página con su imagen y explicación. Sin páginas vacías en la comprobación de contenido de las 31 páginas.
+- 36 páginas, 28 figuras del proceso en el flujo del texto, cuatro tablas nativas de teoría y un índice automático enlazado con 19 destinos. La ilustración conceptual de portada eleva el total a 29 imágenes; no se cuenta como captura real.
+- Cada figura comparte página con su imagen y explicación. Sin páginas vacías en la comprobación de contenido de las 36 páginas.
 - Nombre exacto de escena: `Cepero_Gonzalez_JoseCarlos`, conservando su GUID y actualizando Build Settings.
-- Las 28 imágenes de `manifest.json` están ordenadas cronológicamente por su captura real. El manifiesto conserva fecha y SHA-256.
+- Las 28 imágenes de `manifest.json` están ordenadas cronológicamente por su captura real. El manifiesto conserva fecha y SHA-256. Las figuras 2 y 3 tienen el mismo encuadre; la explicación de la figura 3 se ha corregido para no atribuirle una revisión del Inspector de Spawn que no muestra. No se ha recreado ni sustituido esa toma histórica.
 - El OCR reconoce el nombre del alumno en la barra del editor de todas las imágenes de esta secuencia; véase `comprobacion_identificacion.txt`.
 - Captura nativa con `screencapture -x`, sin incluir el cursor. Sin reconstruir ni retocar pantallas anteriores.
 - Nueva ejecución documentada: se retiraron reloj y botón de la escena, se revisó/probó la base y se reincorporaron. Los scripts de vida y ataque ya existían: no se atribuye su creación a estas imágenes.
