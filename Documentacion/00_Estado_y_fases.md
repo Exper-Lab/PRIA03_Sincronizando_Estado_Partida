@@ -1,6 +1,6 @@
 # PRIA03 — Estado de la versión corregida
 
-José Carlos Cepero González · CIDEAD · 25/12/2026.
+José Carlos Cepero González · CIDEAD · Pruebas: 25/12/2026 · Revisión documental: 29/12/2026.
 
 Proyecto activo: `/Volumes/Desarrollo/UnityDev/PRIA03/PRIA03`. Unity **6000.3.8f1 LTS**; NGO **2.9.2**, Multiplayer Play Mode **2.0.1**, Multiplayer Tools **2.2.8**, Input System **1.18.0**, Unity Transport **2.6.0**. Las versiones efectivas están fijadas en Packages y ProjectVersion.txt.
 
@@ -21,7 +21,7 @@ Base: https://github.com/Developodo/PRIA03-NetworkGameObject-Prediction . ZIP or
 
 ## Secuencia de evidencias
 
-La memoria original de Pages tiene 31 páginas, cuatro tablas nativas y 28 capturas identificadas. No se duplica ni se exporta a PDF. `Capturas_Identificadas/manifest.json` enumera las 28 imágenes por orden real con fecha y SHA-256. Todas muestran `Cepero_Gonzalez_JoseCarlos`, sin cursor.
+La memoria original de Pages tiene 36 páginas, cuatro tablas nativas y 28 figuras con capturas identificadas, más una ilustración conceptual de portada diferenciada de las evidencias. El índice nativo enlaza 19 apartados; §3.1–3.4 muestra y justifica el código verificado. La correspondencia por página y las huellas de código e imágenes se registran en `06_Correspondencia_memoria_final.json`. No se duplica ni se exporta a PDF. `Capturas_Identificadas/manifest.json` enumera las 28 imágenes por orden real con fecha y SHA-256. Todas muestran `Cepero_Gonzalez_JoseCarlos`, sin cursor.
 
 La nueva secuencia retiró únicamente reloj y botón, revisó/probó la base y los incorporó de nuevo mediante la herramienta explícita del editor. Los scripts de vida/ataque ya existían al comenzar esa revisión. No se atribuye a las capturas una importación o creación histórica que no muestran. `Capturas/` y los registros previos son material histórico fuera de las 28 figuras de la memoria actual; las tomas descartadas están identificadas.
 

@@ -1,6 +1,6 @@
 # PRIA03 — Contraste con enunciado y rúbrica
 
-Versión corregida del 25/12/2026. Fuente: enunciado oficial CIDEAD PRIA03 pp. 1–10, contenidos §4.3 y orientaciones. Memoria original de Pages: 31 páginas, cuatro tablas y 28 figuras. Esta matriz registra evidencia observada; no asigna una nota ni afirma que el vídeo esté entregado.
+Pruebas del 25/12/2026; correspondencia actualizada con la memoria final del 29/12/2026. Fuente: enunciado oficial CIDEAD PRIA03 pp. 1–10, contenidos §4.3 y orientaciones. Memoria original de Pages: 36 páginas, cuatro tablas y 28 figuras reales, más la portada conceptual. Índice nativo enlazado y anexo de implementación en pp. 32–35. Esta matriz registra evidencia observada; no asigna una nota ni afirma que el vídeo esté entregado.
 
 ## Teoría: quince apartados contrastados
 
@@ -19,7 +19,7 @@ Fuentes exclusivamente oficiales: temario y documentación/código instalado de 
 | Teoría amplia, técnica y coherente | 2,5 | §1.1–1.4; tablas 1–4 | Quince aspectos revisados con fuentes oficiales |
 | Escena completa del apartado 4.3 | 2 | §2.1, figuras 1–10; escena identificada y prefab | Configuración y ejecución real en dos procesos |
 | Elementos y assets añadidos | 2 | §2.3, figuras 11–14; MatchTimer, NetworkObject, TMP, Button y adaptador | Referencias y posición verificadas; reloj sin solapamiento |
-| Código y justificación | 2 | §2.2–2.3; scripts y pruebas §2.4–2.6 | Autoridad, daño, deduplicación, cooldown, suscripciones, reloj y jugador local explicados |
+| Código y justificación | 2 | §2.2–2.3; anexo §3.1–3.4 (pp. 32–35); scripts y pruebas §2.4–2.6 | Autoridad, daño, deduplicación, cooldown, suscripciones, reloj y jugador local explicados |
 | Repositorio propio enlazado | 0,5 | §2.7 y README, URL de Exper-Lab | Publicación de la versión corregida; comprobación del árbol remoto al finalizar |
 | Vídeo de al menos 30 s, demostración y explicación | 1 | Requisitos §2.7 | Lo prepara el alumno; no se atribuye un vídeo final ya entregado |
 | Total de la tabla | 10 | | Sin estimar calificación |
@@ -50,7 +50,7 @@ Las figuras remiten a `Capturas_Identificadas/manifest.json`. Figuras 1–14 est
 - a, f: NetworkObjects de jugador y reloj; NetworkManager, transporte y prefab, figuras 2, 4–6, 11.
 - b, d: Attack/PlayerStats/MatchTimer, RPC, NetworkVariables y permisos; §2.2–2.3 y pruebas.
 - c: teoría NetworkTransform y sincronización espacial del controlador predictivo del apartado 4.3; figuras 6 y 9–10. No se añade un componente competidor a la misma cápsula.
-- e: escena identificada, Build Settings, objetos de escena y puntos Spawn; figuras 1–3 y 11.
+- e: escena identificada, Build Settings, objetos de escena y puntos Spawn; escena y CharacterMotorCC, con jerarquía visible en figuras 1–3 y reloj en figura 11. La figura 3 repite el encuadre de la 2 y no acredita una inspección independiente de Spawn; esta limitación se indica también en Pages.
 - g: condiciones de conexión degradada y análisis de retardo, jitter/pérdida; figuras 21–24. Son dos procesos del mismo Mac, no dos dispositivos o redes físicas.
 
-Sin páginas vacías en la auditoría de contenido de Pages; cada figura comparte página con su imagen y explicación. La identificación se verifica en las 28 capturas mediante OCR y revisión de la barra del editor. El archivo original de Pages permanece en iCloud y no se publica una memoria duplicada.
+Sin páginas vacías en la auditoría de contenido de Pages; cada figura comparte página con su imagen y explicación. La identificación se verifica en las 28 capturas mediante OCR y revisión de la barra del editor. Las figuras 2 y 3 comparten la misma imagen, tal como declara la memoria final. La portada es una ilustración conceptual, no una prueba. Véase `06_Correspondencia_memoria_final.json` para la paginación completa, las huellas y el anexo de código. El archivo original de Pages permanece en iCloud y no se publica una memoria duplicada.

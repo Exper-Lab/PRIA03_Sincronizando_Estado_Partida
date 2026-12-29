@@ -1,0 +1,584 @@
+{
+  "revision_documental": "2026-12-29",
+  "fecha_pruebas": "2026-12-25",
+  "referencia_funcional": "f784c74d133e8314e4aa3650ccfa7bad4c53c688",
+  "memoria": {
+    "nombre": "Cepero_Gonzalez_JoseCarlos_PRIA03_Tarea.pages",
+    "sha256_archivo_observado": "fe794d2983feed3315c551c1c02ed826cd53dbd97b6685868b0b181a124d402c",
+    "paginas": 36,
+    "tablas_editables": 4,
+    "figuras_proceso": 28,
+    "imagenes_totales_con_portada": 29,
+    "destinos_indice": 19,
+    "paginas_vacias": 0,
+    "archivo_original_no_duplicado": true
+  },
+  "portada": {
+    "archivo": "Documentacion/Portada_PRIA03_conceptual.png",
+    "sha256": "2408edd054446f295e209394e67a7c8c01479e7eea6717014d4db811982eda4f",
+    "tipo": "ilustracion conceptual; no es captura de ejecucion"
+  },
+  "apartados": [
+    {
+      "apartado": "1. Fundamentación técnica",
+      "pagina": 3
+    },
+    {
+      "apartado": "1.1. NetworkVariable: sincronización del estado lógico",
+      "pagina": 3
+    },
+    {
+      "apartado": "1.2. NetworkTransform: sincronización espacial",
+      "pagina": 4
+    },
+    {
+      "apartado": "1.3. NetworkRigidbody: física validada en red",
+      "pagina": 5
+    },
+    {
+      "apartado": "1.4. Comparación y arquitectura de la práctica",
+      "pagina": 7
+    },
+    {
+      "apartado": "2. Desarrollo práctico: integración y pruebas",
+      "pagina": 8
+    },
+    {
+      "apartado": "2.1. Preparación y comprobación de la base",
+      "pagina": 8
+    },
+    {
+      "apartado": "2.2. Código de vida, ataque y autoridad",
+      "pagina": 18
+    },
+    {
+      "apartado": "2.3. Creación del reloj y del botón",
+      "pagina": 19
+    },
+    {
+      "apartado": "2.4. Pruebas funcionales de la ampliación",
+      "pagina": 23
+    },
+    {
+      "apartado": "2.5. Casos límite y latencia",
+      "pagina": 26
+    },
+    {
+      "apartado": "2.6. Reinicio y revisión de consola",
+      "pagina": 30
+    },
+    {
+      "apartado": "2.7. Repositorio, vídeo y comprobación de entrega",
+      "pagina": 31
+    },
+    {
+      "apartado": "3. Implementación justificada: código verificado",
+      "pagina": 32
+    },
+    {
+      "apartado": "3.1. Ataque y validación del servidor",
+      "pagina": 32
+    },
+    {
+      "apartado": "3.2. Vida persistente y representación local",
+      "pagina": 33
+    },
+    {
+      "apartado": "3.3. Un único reloj de partida",
+      "pagina": 34
+    },
+    {
+      "apartado": "3.4. Botón conectado al jugador local",
+      "pagina": 35
+    },
+    {
+      "apartado": "4. Fuentes oficiales de trabajo",
+      "pagina": 36
+    }
+  ],
+  "paginas": [
+    {
+      "pagina": 1,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 2,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 3,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 4,
+      "imagenes": 0,
+      "tablas": 1,
+      "figuras": []
+    },
+    {
+      "pagina": 5,
+      "imagenes": 0,
+      "tablas": 1,
+      "figuras": []
+    },
+    {
+      "pagina": 6,
+      "imagenes": 0,
+      "tablas": 1,
+      "figuras": []
+    },
+    {
+      "pagina": 7,
+      "imagenes": 0,
+      "tablas": 1,
+      "figuras": []
+    },
+    {
+      "pagina": 8,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        1
+      ]
+    },
+    {
+      "pagina": 9,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        2
+      ]
+    },
+    {
+      "pagina": 10,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        3
+      ]
+    },
+    {
+      "pagina": 11,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        4
+      ]
+    },
+    {
+      "pagina": 12,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        5
+      ]
+    },
+    {
+      "pagina": 13,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        6
+      ]
+    },
+    {
+      "pagina": 14,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        7
+      ]
+    },
+    {
+      "pagina": 15,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        8
+      ]
+    },
+    {
+      "pagina": 16,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        9
+      ]
+    },
+    {
+      "pagina": 17,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        10
+      ]
+    },
+    {
+      "pagina": 18,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 19,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        11
+      ]
+    },
+    {
+      "pagina": 20,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        12
+      ]
+    },
+    {
+      "pagina": 21,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        13
+      ]
+    },
+    {
+      "pagina": 22,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        14
+      ]
+    },
+    {
+      "pagina": 23,
+      "imagenes": 2,
+      "tablas": 0,
+      "figuras": [
+        15,
+        16
+      ]
+    },
+    {
+      "pagina": 24,
+      "imagenes": 2,
+      "tablas": 0,
+      "figuras": [
+        17,
+        18
+      ]
+    },
+    {
+      "pagina": 25,
+      "imagenes": 2,
+      "tablas": 0,
+      "figuras": [
+        19,
+        20
+      ]
+    },
+    {
+      "pagina": 26,
+      "imagenes": 2,
+      "tablas": 0,
+      "figuras": [
+        21,
+        22
+      ]
+    },
+    {
+      "pagina": 27,
+      "imagenes": 2,
+      "tablas": 0,
+      "figuras": [
+        23,
+        24
+      ]
+    },
+    {
+      "pagina": 28,
+      "imagenes": 2,
+      "tablas": 0,
+      "figuras": [
+        25,
+        26
+      ]
+    },
+    {
+      "pagina": 29,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        27
+      ]
+    },
+    {
+      "pagina": 30,
+      "imagenes": 1,
+      "tablas": 0,
+      "figuras": [
+        28
+      ]
+    },
+    {
+      "pagina": 31,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 32,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 33,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 34,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 35,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    },
+    {
+      "pagina": 36,
+      "imagenes": 0,
+      "tablas": 0,
+      "figuras": []
+    }
+  ],
+  "figuras": [
+    {
+      "figura": 1,
+      "archivo": "01_escena_base_identificada.png",
+      "capturada": "2026-12-25T16:24:40.972762+01:00",
+      "sha256": "c6d9dbf74ccd0bf94dccfed46b8694022ab8bc40cacf5f8918e6dbd9236fbe4c",
+      "pagina": 8
+    },
+    {
+      "figura": 2,
+      "archivo": "02_networkmanager.png",
+      "capturada": "2026-12-25T16:27:34.249676+01:00",
+      "sha256": "bced6ce063951a000da5fac5a7eea3978fa9dc6649cf26dcd65052ff95a730ca",
+      "pagina": 9
+    },
+    {
+      "figura": 3,
+      "archivo": "03_suelo_spawn.png",
+      "capturada": "2026-12-25T16:27:46.740691+01:00",
+      "sha256": "bced6ce063951a000da5fac5a7eea3978fa9dc6649cf26dcd65052ff95a730ca",
+      "pagina": 10,
+      "encuadre_repetido_de_figura": 2
+    },
+    {
+      "figura": 4,
+      "archivo": "04_prefab_jugador.png",
+      "capturada": "2026-12-25T16:27:48.927844+01:00",
+      "sha256": "80d2bc521d3fcbf063621524a7a9b597413849d7a0ec97ea4cf331c9dcdc4ad0",
+      "pagina": 11
+    },
+    {
+      "figura": 5,
+      "archivo": "05_prefab_vida_motor.png",
+      "capturada": "2026-12-25T16:28:26.438796+01:00",
+      "sha256": "ba48479439becc289624f4bfc0c14d3f5d61d8fedb41ba99b2163bad585ff013",
+      "pagina": 12
+    },
+    {
+      "figura": 6,
+      "archivo": "06_ataque_configuracion.png",
+      "capturada": "2026-12-25T16:28:27.513861+01:00",
+      "sha256": "4e57790669505930d2065e2fc80ff4067eb59b77712c3f16a129273ac2b474c8",
+      "pagina": 13
+    },
+    {
+      "figura": 7,
+      "archivo": "07_input_actions.png",
+      "capturada": "2026-12-25T16:28:41.036053+01:00",
+      "sha256": "308cec97b5257cf05dc482313b04d7109f0cbcc34b1eb260fed18686b2b4e461",
+      "pagina": 14
+    },
+    {
+      "figura": 8,
+      "archivo": "08_base_dos_instancias.png",
+      "capturada": "2026-12-25T16:29:43.044007+01:00",
+      "sha256": "3d7564de88dddb5d59e512b8ac7e1ef03c37c513210622590b37cfd9a7ce864e",
+      "pagina": 15
+    },
+    {
+      "figura": 9,
+      "archivo": "09_host_movimiento_salto.png",
+      "capturada": "2026-12-25T16:30:02.896994+01:00",
+      "sha256": "16968f83bdcce2690d76b6cba3a461a69ddf87def48e3ea29bcf171bd1f9d2c3",
+      "pagina": 16
+    },
+    {
+      "figura": 10,
+      "archivo": "10_client_movimiento_salto.png",
+      "capturada": "2026-12-25T16:30:04.300958+01:00",
+      "sha256": "838069377156e5dfd5bc88872ea09eb21a4f845dc09bbd34d42c652c824d77c6",
+      "pagina": 17
+    },
+    {
+      "figura": 11,
+      "archivo": "11_creacion_reloj_networkobject.png",
+      "capturada": "2026-12-25T16:30:22.992753+01:00",
+      "sha256": "bd124d7235beed24a2da6da4c8a485c6eb5dedf2455696f77fe7cb16aa0117b4",
+      "pagina": 19
+    },
+    {
+      "figura": 12,
+      "archivo": "12_reloj_recttransform.png",
+      "capturada": "2026-12-25T16:30:34.078675+01:00",
+      "sha256": "fd64e577ab5978e1bb6ee2df35b5353e0ce9a6f510d403a948889b56fbff948d",
+      "pagina": 20
+    },
+    {
+      "figura": 13,
+      "archivo": "13_boton_recttransform.png",
+      "capturada": "2026-12-25T16:30:35.256846+01:00",
+      "sha256": "20d248c622f425ffce27d54176c029e9da6289414a267b75f10b88d85d213433",
+      "pagina": 21
+    },
+    {
+      "figura": 14,
+      "archivo": "14_boton_adaptador.png",
+      "capturada": "2026-12-25T16:30:53.274126+01:00",
+      "sha256": "165d448217534e0d43cd8cf61765bfaa5db6ed0991a55d6ea5e0a3405c8ff2c3",
+      "pagina": 22
+    },
+    {
+      "figura": 15,
+      "archivo": "15_interfaz_sin_sesion.png",
+      "capturada": "2026-12-25T16:30:57.544260+01:00",
+      "sha256": "8c954e24574b56c50d9cb29e1cc08cf99a59ec5030842e8330990d505d45edc3",
+      "pagina": 23
+    },
+    {
+      "figura": 16,
+      "archivo": "16_host_reloj.png",
+      "capturada": "2026-12-25T16:31:02.786444+01:00",
+      "sha256": "7a31bc859ecaa67adf687f0c41f37c4b68808992af42be67ecf8203140d45625",
+      "pagina": 23
+    },
+    {
+      "figura": 17,
+      "archivo": "17_client_tardio.png",
+      "capturada": "2026-12-25T16:31:07.042848+01:00",
+      "sha256": "5c5b458fd63e6dce5458f80d2d5ad52030e50e873c5ffc138d49ee72d534f138",
+      "pagina": 24
+    },
+    {
+      "figura": 18,
+      "archivo": "18_host_empujon_dano.png",
+      "capturada": "2026-12-25T16:31:29.117558+01:00",
+      "sha256": "cbd1e169a5aa63c067e66bc04f1f518f98dd68eca890e224c356e1f2aa810c87",
+      "pagina": 24
+    },
+    {
+      "figura": 19,
+      "archivo": "19_client_boton_ataque.png",
+      "capturada": "2026-12-25T16:31:44.897631+01:00",
+      "sha256": "86684cefbc8cd525cf71435e634188e83bbd1bf0246ae0ab5d56fad379d8d556",
+      "pagina": 25
+    },
+    {
+      "figura": 20,
+      "archivo": "20_host_boton_ataque.png",
+      "capturada": "2026-12-25T16:31:59.918051+01:00",
+      "sha256": "6e2ac1385e2fa025f43d144a8af9fd80f8c4bdcfa53194c81389aa6ca7c31634",
+      "pagina": 25
+    },
+    {
+      "figura": 21,
+      "archivo": "21_latencia_configuracion.png",
+      "capturada": "2026-12-25T16:32:14.161250+01:00",
+      "sha256": "d951195de77dda63bb47266f7bc424965d15d9f51d9e71ff5c8c645759cfb644",
+      "pagina": 26
+    },
+    {
+      "figura": 22,
+      "archivo": "22_fuera_alcance.png",
+      "capturada": "2026-12-25T16:32:17.425647+01:00",
+      "sha256": "226f20457c5413e8ab5824b849eff169f8576b43b6918d4511faa5646a5b5f43",
+      "pagina": 26
+    },
+    {
+      "figura": 23,
+      "archivo": "23_dano_con_latencia.png",
+      "capturada": "2026-12-25T16:32:20.680205+01:00",
+      "sha256": "d4d80f133808d471c694d00531a3912fe1b28e05be19249bb0aba0d7916d2e50",
+      "pagina": 27
+    },
+    {
+      "figura": 24,
+      "archivo": "24_vida_minima.png",
+      "capturada": "2026-12-25T16:32:49.718377+01:00",
+      "sha256": "70566a01b5cb870a9555b73e8eb3dfe80fec2e252fd2cf21047b9e8c94ac8ea5",
+      "pagina": 27
+    },
+    {
+      "figura": 25,
+      "archivo": "25_desconexion.png",
+      "capturada": "2026-12-25T16:32:52.971126+01:00",
+      "sha256": "6797c3c837bd683ecf4669544f9624651d9ecc37b4ff60c1688e34409cbb0dcf",
+      "pagina": 28
+    },
+    {
+      "figura": 26,
+      "archivo": "26_reconexion.png",
+      "capturada": "2026-12-25T16:32:57.218103+01:00",
+      "sha256": "56dec327fc83c4e054067014ae29b822558f5a9532962e081db3987abcafc075",
+      "pagina": 28
+    },
+    {
+      "figura": 27,
+      "archivo": "27_resultado_limite.png",
+      "capturada": "2026-12-25T16:33:24.647590+01:00",
+      "sha256": "bd26214005756d79b27ee45377e6f7353ca5447e01e47f9ecb57d18177eea54e",
+      "pagina": 29
+    },
+    {
+      "figura": 28,
+      "archivo": "29_reinicio_consolas.png",
+      "capturada": "2026-12-25T16:34:12.527972+01:00",
+      "sha256": "69d22f4324ce56e1dc5553fc1fa2159fbe2b5befea9c4a51193a995947235c60",
+      "pagina": 30
+    }
+  ],
+  "codigo_anexo": {
+    "Assets/Scripts/MatchTimer.cs": "729ec3332e69793a2d78e037fdbeb8d7f935262d943029b60e3e73f734710afc",
+    "Assets/Scripts/AttackButton.cs": "a333fab1f37fb3e07471e6493cce00ff50c8c425faa1097b8b5ca84853abc069",
+    "Assets/Scripts/Character/Attack.cs": "387e0c891bbe70da4ef8d37e05d63203ddfc538b6380ffe68e85d59023221bad",
+    "Assets/Scripts/Character/PlayerStats.cs": "13e2780e505a9d217248f321a299f1ea5d21cbb32b230f50152746f28759d301",
+    "Assets/Scripts/Character/CharacterMotorCC.cs": "75c45ddb7a93d63796df1d180f3f3ed8bac8b214c0322cf5845d57cf71d5add4",
+    "Assets/Scripts/Character/NetPredictedController.cs": "26869c02540361e1dfc0ed689f85a454353b5336cf50948189b3f6dd2e7e3e77",
+    "Assets/Scripts/SimpleNetUI.cs": "0fc831c7acc124957c2fd960ccf9b8217ceaab267bc3db98f8d6ee7609115d0e"
+  },
+  "escena": {
+    "archivo": "Assets/Scenes/Cepero_Gonzalez_JoseCarlos.unity",
+    "sha256": "b929e53b82671492695a4ddd17412cd1ef2ea729ecbb085f09b7139736b10492",
+    "cambio_respecto_referencia": "Serializacion TMP Normal y rid interno del preset None; sin cambios funcionales."
+  },
+  "entrega_alumno": [
+    "Video final con perfil Moodle",
+    "Exportacion final a PDF"
+  ]
+}
